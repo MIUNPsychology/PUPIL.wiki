@@ -14,7 +14,8 @@ The documentation is split into three different parts:
 
 * [Background](user_background): What is PUPIL and why was it created?
 * [Terminology](user_terminology): What do the terms in the PUPIL lingo mean?
-* [Basics](user_basics): How to log in and what the important parts of PUPIL are.
+* [Basics](user_basics): How to log in and create a project.
+* [Images](user_images): How to upload and manage images. 
 * [Scene types](user_scene_types): What are the available components that can be used in a project?
 * [Blocks](user_blocks): What are blocks, and how can these be used?
 * [Project settings](user_project_settings): How to configure projects
