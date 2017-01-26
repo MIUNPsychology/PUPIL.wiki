@@ -2,13 +2,10 @@
 
 Welcome to the PUPIL wiki!
 
-This the index page of the documentation. For a more formal "homepage" see (what?). 
+This the index page of the documentation. The documentation is split into two different parts:
 
-The documentation is split into three different parts:
-
-* User documentation: What PUPIL is and how to use it, from a teacher perspective. 
-* Administrative documentation: How to install PUPIL, make backups, add users etc. 
-* System documentation: Technical information about source code and data structures
+* User documentation: What PUPIL is and how to use it, from a teacher perspective. This documentation can be found below. 
+* System documentation: Technical information about source code and data structures. This documentation can be found [https://github.com/MIUNPsychology/PUPIL/blob/master/docs/old_system_manual.pdf](in a PDF file at github).
 
 ## User documentation
 
@@ -24,9 +21,3 @@ The documentation is split into three different parts:
 * [Data](user_data): How to manage and read data
 * [Advanced](user_advanced): Various special-case functionality
 
-## Administrative documentation
-
-## System documentation
-
-
-[Test](testpage)
