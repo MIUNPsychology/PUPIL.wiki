@@ -19,7 +19,7 @@ The documentation is split into three different parts:
 * [Scene](user_scenes): How to create scenes, and what types of scenes exist.
 * [Blocks](user_blocks): What are blocks, and how can these be used?
 * [Project settings](user_project_settings): How to configure projects
-* [Students](user_students): How to manage users (students) and permissions
+* [Students](user_students): How to manage respondents (students) and permissions
 * [Experiments](user_experiments): How to run the experiments in practice, for example how to distribute links to experiments
 * [Data](user_data): How to manage and read data
 * [Advanced](user_advanced): Various special-case functionality
