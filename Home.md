@@ -5,7 +5,8 @@ Welcome to the PUPIL wiki!
 This the index page of the documentation. The documentation is split into two different parts:
 
 * User documentation: What PUPIL is and how to use it, from a teacher perspective. This documentation can be found below. 
-* System documentation: Technical information about source code and data structures. This documentation can be found [https://github.com/MIUNPsychology/PUPIL/blob/master/docs/old_system_manual.pdf](in a PDF file at github).
+* System documentation: Technical information about source code and data structures. This documentation can be found
+(in a PDF file at github)[https://github.com/MIUNPsychology/PUPIL/blob/master/docs/old_system_manual.pdf].
 
 ## User documentation
 
