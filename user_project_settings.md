@@ -3,6 +3,8 @@
 Having created scenes and assigned them to blocks we can finish up our project by setting global
 options. To open this window go to the scene list window and click “Globals”.
 
+![project settings](project-globals-1.png)
+
 ## Text screens
 
 As an alternative to creating text scenes, text can be shown before and after the project is run. In the
